@@ -9,7 +9,7 @@ sourceKeys: ["steamNews"]
 preRelease: false
 order: 2
 cover: "/images/ptl-crop-leni-ally.jpg"
-updatedAt: "2026-11-16"
+updatedAt: "2026-11-30"
 ---
 
 **Leni** is the one human ally the publisher has named. From the official release announcement on the Steam news hub for App 2713000:
@@ -22,7 +22,7 @@ updatedAt: "2026-11-16"
 
 The announcement describes Leni as Sophia's **friend**, someone who helps her face "dangerous enemies and deadly trials." The same paragraph adds a detail that reframes the trip: "the companions she once tried to escape are **never far behind**." Sophia's old crew are pursuing her on the island, and Leni is singled out as the exception — the named helper rather than another pursuer.
 
-The official material does not state Leni's age or appearance, whether Leni was part of the plunderer crew Sophia came from, or how Leni's story ends.
+The November 26 official Q&A confirms that Sophia recruited Leni after they met in Greece. It does not give Leni’s age in the main story. The [Sea Scorpion lore guide](/resonance-sea-scorpion-sophia-leni/) covers why this friendship matters in the Chapter 5 naming scene.
 
 ## Leni in Chapter III: the lens
 
