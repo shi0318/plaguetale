@@ -10,10 +10,12 @@ preRelease: false
 order: 3
 draft: false
 cover: "/images/ptl-ss-gold-chamber.jpg"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-13"
 ---
 
 Resonance: A Plague Tale Legacy has **275 collectible locations** across its 14 chapters. There are four counters and four collect-all achievements, and exactly one of the four behaves differently from the rest. Story completion is not 100%: the full list also includes 36 Steam achievements, several of which ask for a combat setup or a single optional moment rather than a pickup.
+
+This page is for players asking **what can I still miss in each chapter, and in what order should I clean up?** The short answer: Blades, Artefacts and Charms can be recovered through Story Select after the credits, while Resonance Points cannot. That single boundary decides whether you sweep as you go or leave a chapter for later. The chapter table below records published counts, not a suggested difficulty order; an achievement's global unlock rate says nothing about which pickup is hardest to reach.
 
 <figure>
   <img src="/images/ptl-ss-gold-chamber.jpg" alt="Sophia stands in a gold-ringed underground chamber looking toward a lit opening" width="1920" height="1080" loading="lazy" decoding="async" />
@@ -51,6 +53,15 @@ Track them as four lists, not one. The achievement names are a good guide to how
 | 14 — What Remains | 0 | 0 | 0 |
 
 **Chapters 8 and 14 hold nothing**: Resonance is a dream interlude and What Remains is the epilogue. **Chapter 3 is the Artefact chapter**, with six of them and no combat at all, so there is no reason to rush it. For the eight Blades room by room, use the [Blade locations guide](/plague-tale-legacy-all-blade-locations/).
+
+A count is not a route. Use the table to decide where a cleanup pass is worth the time, then verify against your own in-game tracker rather than assuming a chapter is complete because its row is small. Chapter 5 and Chapter 7 are the dense pickup chapters (five and four Artefacts, five Charms each); Chapter 3 holds the most Artefacts but no Blade; Chapters 11 to 13 tail off to a few Artefacts and Charms with no Blade. Chapters 8 and 14 need no sweep at all.
+
+| What you are checking | The signal in the chapter table | Where to verify in game |
+| --- | --- | --- |
+| Did I already clear this chapter's pickups? | Compare the row's Blade/Artefact/Charm counts against your notes | Artefacts menu for relics; Sophia menu for Blades and Charms |
+| Is a chapter worth a dedicated sweep? | Six Artefacts in Ch. 3, five in Ch. 5, four each in Ch. 7 and Ch. 10 | The chapter list in [Story Select cleanup](/story-select-cleanup/) |
+| Is this a no-collectible chapter? | Ch. 8 and Ch. 14 show zero in all three columns | The chapter menu's trackers, where present |
+| Did I miss something that cannot be recovered later? | The Resonance Point counter, not any of the three columns | Artefacts menu, bottom-left corner |
 
 ## Charms and Pierced Coins
 
@@ -99,6 +110,35 @@ Combat challenges are a separate track from exploration. **Inherited brutality**
 - **Theater enthusiast** (24.5%): watch the entire puppet show at the carnival in Chapter 2.
 
 Both are missed by walking past, not by difficulty. The [missable achievements guide](/missable-achievements-guide/) covers them with the other one-off unlocks.
+
+## Ordered cleanup after the credits
+
+The collect-all achievements do not force one fixed route, but the recovery rules do impose an order. Work through these steps so a late pickup cannot be lost:
+
+1. **Check the four counters in their own menus** — Artefacts menu (relics and the Resonance Point total in the bottom-left corner), Sophia menu (Blades and Charms), and profile select on boot for overall completion. Do not start from a chapter you merely remember being short.
+2. **Reconcile each chapter row against your notes**, starting with the dense Artefact chapters (3, 5, 7, 10) and skipping Chapters 8 and 14, which hold nothing.
+3. **Use Story Select for the recoverable sets** — Blades, Artefacts and Charms. The chapter menu shows trackers for these, and quitting to the main menu makes a late pickup register immediately. See the [Story Select cleanup guide](/story-select-cleanup/) for the workflow.
+4. **Handle Resonance Points on the current run only.** They save at the next checkpoint, do not carry through Story Select, have no chapter-menu tracker, and cannot be farmed on a replay. With 165 of 200 needed, treat a missed dead end as a decision about the current run rather than an item on a cleanup list.
+5. **Separate the one-off exploration achievements** (Sea you later!, Theater enthusiast) from the pickup counters. They are missed by walking past, not by a collectible count.
+6. **Only then compare against the full achievement list**, since 100% means the four counters plus all 36 Steam achievements. Combat challenges are their own track.
+
+## Common failure causes and the recovery order
+
+| Symptom | Most likely cause | First thing to do |
+| --- | --- | --- |
+| A pickup appears but the counter stays still | A stale interface state or a pickup animation that did not complete | Quit to the main menu and recheck the relevant menu; quitting registers a late pickup for the three recoverable sets |
+| Resonance Points reset to an earlier total | Reloading an earlier chapter or dying before the next checkpoint | Confirm the checkpoint rule, then sweep dead ends on the current run; Story Select will not restore them |
+| A collect-all achievement does not unlock | Mixing two lists (for example Charms and Pierced Coins, or Blades and Relics) | Recheck each counter in its own menu and copy the in-game tracker's wording exactly |
+| Cleanup pass finds nothing | Targeting a zero-collectible chapter | Check the row for Chapters 8 and 14 before spending time there |
+| A chapter looks complete but a pickup is gone | Confusing a small row with a finished chapter | Compare the row's counts against notes, not against difficulty or an achievement rate |
+
+The first response is always a reversible check in the relevant menu. Do not replay a whole campaign or overwrite an earlier save to test a counter; none of the four lists requires that, and a Story Select reload is exactly what resets the Resonance Point total.
+
+## What still holds and what to keep separate
+
+What has not changed: 275 locations across 14 chapters, the four named counters, the four collect-all achievements, and the fact that story completion is not 100%. The per-chapter counts and the [Blade locations guide](/plague-tale-legacy-all-blade-locations/) remain the reference for what exists; the [walkthrough](/walkthrough/) remains the route; the [achievements guide](/achievements-guide/) remains the full requirement and rate list.
+
+What this update adds is the decision layer around those facts: which sets are recoverable, which are not, where to read each counter, and in what order to clean up. The unlock-rate snapshots on this page are dated observations (September 1 and October 17, 2026), not difficulty ratings and not a recommended pickup order. No December patch was found in the tracked records for this retail title, so the collectible rules described here are the current ones as checked on December 13, 2026; no new collectible type, chapter count or route has been added.
 
 ## Related pages
 

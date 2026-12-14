@@ -29,7 +29,7 @@ export const COLLECTIBLE_TYPES = [
   {
     name: 'Resonant Points',
     count: COLLECTIBLE_TOTALS.resonantPoints,
-    how: 'The volume collectible. Sweep dead-end ledges, cliff trails, and rooms after a fight. Story Select for leftover hundreds.',
+    how: 'The volume collectible. Sweep dead-end ledges, cliff trails, and rooms after a fight on the current run. They save at the next checkpoint and do not carry through Story Select, so do not leave them for a cleanup pass.',
     where: 'Every chapter. Two hundred total — treat as a running counter, not one chest.',
   },
 ] as const;
