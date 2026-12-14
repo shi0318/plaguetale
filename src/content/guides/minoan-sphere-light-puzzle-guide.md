@@ -12,7 +12,7 @@ updatedAt: "2026-11-16"
 cover: "/images/ptl-light-puzzle.webp"
 ---
 
-The stolen **Minoan sphere** is the other half of the game. The official Steam description says Sophia steals it and uses it to manipulate light — a force that **Daedalus** wove into the heart of the island. Light puzzles are the spine of the exploration, and over the campaign the sphere gains three powers that turn it from a door key into a weapon.
+The stolen **Minoan sphere** is the other half of the game. The official Steam description says Sophia steals it and uses it to manipulate light — a force that **Daedalus** wove into the heart of the island. Light puzzles are the spine of the exploration, and over the campaign the sphere gains three powers that turn it from a door key into a weapon. If you are unsure whether a problem belongs to the sphere, the Prism, Focus Attack or the skill tree, start with the [Prism and light system map](/resonance-prism-light-system/).
 
 <figure>
   <img src="/images/ptl-ss-sphere-puzzle.jpg" alt="Sophia holds the Minoan sphere as cyan light traces a floor puzzle in a stone chamber" width="1920" height="1080" loading="lazy" decoding="async" />
