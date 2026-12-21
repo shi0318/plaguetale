@@ -18,6 +18,8 @@ cover: "/images/ptl-island-trail.webp"
   <figcaption>Official Steam screenshot of the Minotaur's Island.</figcaption>
 </figure>
 
+
+For the dated December 2026 Winter Sale price, review figures and a "what to read first" path, see the [Winter Sale buy checks guide](/resonance-winter-sale-buy-checks/).
 ## Release date at a glance
 
 | Detail | Confirmed information |
