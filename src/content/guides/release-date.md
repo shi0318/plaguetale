@@ -72,7 +72,7 @@ Steam does not list a separate deluxe or collector's edition for the base game. 
 - **Pre-order bonus:** the Resonance FAQ and the release-date announcement both list The Heritage Pack as a free pre-order DLC. The [allies and crew guide](/allies-and-crew/) covers its contents: the Minoan Sword and Alec's Pendant.
 - **After launch:** it is listed as its own Steam app, **3837640**, at **$3.99** next to the $49.99 base game.
 
-The pack does not add a chapter or a rat-swarm mode, and it is not the patch. The bug-fix update is free, so install it whether or not you buy the pack. The [Blade locations guide](/plague-tale-legacy-all-blade-locations/) notes that the Minoan Sword does not count toward the Blade achievements.
+For the official item-by-item effects, digital artbook details and the achievement boundary, see the [Heritage Pack contents guide](/resonance-heritage-pack-contents-checks/). The pack does not add a chapter or a rat-swarm mode, and it is not the patch. The bug-fix update is free, so install it whether or not you buy the pack. The [Blade locations guide](/plague-tale-legacy-all-blade-locations/) notes that the Minoan Sword does not count toward the Blade achievements.
 
 If you are waiting for a sale, the Very Positive reviews are about the base game. The pack can wait; it does not stretch the roughly 10-hour campaign that Steam reviewers describe.
 
