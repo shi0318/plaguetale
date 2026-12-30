@@ -17,8 +17,16 @@ export const SOURCES = {
     url: 'https://store.steampowered.com/app/2713000/Resonance_A_Plague_Tale_Legacy/',
     publisher: 'Valve / Steam',
     status: 'platform',
-    lastChecked: '2026-08-28',
-    note: 'App id 2713000, developer, publisher, release date, price, genres, categories, languages, screenshots, and the official Steam description.',
+    lastChecked: '2026-12-30',
+    note: 'App id 2713000: developer, publisher, release date, price, features, 17 supported languages with 5 full-audio languages, screenshots, and the official Steam description.',
+  },
+  epic: {
+    label: 'Epic Games Store listing',
+    url: 'https://store.epicgames.com/p/resonance-a-plague-tale-legacy-resonance-a-plague-tale-legacy-dlc-0-a75e43?lang=en-US',
+    publisher: 'Epic Games / Focus Entertainment',
+    status: 'platform',
+    lastChecked: '2026-12-30',
+    note: 'Official language table: 17 text languages and 5 full audio languages (English, French, German, Spanish (Spain), Simplified Chinese), plus PC requirements and Heritage Pack description.',
   },
   focus: {
     label: 'Focus Entertainment official site',

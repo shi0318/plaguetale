@@ -50,7 +50,7 @@ The October 6 update also made PSSR settings save properly on PS5 and fixed 21:9
 
 ## Subtitles and colour options
 
-The store listing does not list subtitle languages, caption size, speaker labels, colour-blind presets, colour filters, or contrast controls. That does not mean they are missing. It means the details sit in the game's language and accessibility menus, not in the listing. The October 6 update lists **accessibility, audio, and localization fixes** without itemising them, so check your subtitle, audio, and language settings after installing it.
+The store listing does not list subtitle languages, caption size, speaker labels, colour-blind presets, colour filters, or contrast controls. That does not mean they are missing. For the official 5 voiced and 17 text languages published on the Epic Games Store and Steam language tables, see the [languages and dubbing checks guide](/resonance-languages-and-dubbing-checks/). It means the details sit in the game's language and accessibility menus, not in the listing. The October 6 update lists **accessibility, audio, and localization fixes** without itemising them, so check your subtitle, audio, and language settings after installing it.
 
 Do not count on an option just because an earlier Plague Tale game had it. If you are buying for a particular accessibility need, check the in-game menus or the platform's refund terms first.
 
